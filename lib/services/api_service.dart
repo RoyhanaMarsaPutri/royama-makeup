@@ -5,7 +5,7 @@ import '../models/service_item.dart';
 class ApiService {
   // GANTI USERNAME dengan username GitHub kamu (file: api/services.json di repo).
   static const String url =
-      'https://raw.githubusercontent.com/RoyhanaMarsaPutri/royama-makeup/main/api/services.json';
+      'https://raw.githubusercontent.com/RoyhanaMarsaPutri/royama-makeup/main/data/services.json';
 
   Future<List<ServiceItem>> fetchServices() async {
     final res = await http.get(Uri.parse(url)).timeout(const Duration(seconds: 10));
