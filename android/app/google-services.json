@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "104862673887",
+    "project_id": "royama-beauty",
+    "storage_bucket": "royama-beauty.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104862673887:android:fca47ed1d981019350326a",
+        "android_client_info": {
+          "package_name": "com.example.royama_beauty"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8S0RtXUGKNM9aVo9fji0LZPHnRc-cxag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+[
+  {"id":"1","name":"Natural Makeup Harian","category":"Natural Makeup","price":150000,"duration":"± 45 menit","imageUrl":"","description":"Riasan natural dan sederhana untuk kegiatan sehari-hari, kuliah, atau acara santai. Hasil segar, rapi, dan tidak berlebihan."},
+  {"id":"2","name":"Natural Makeup Foto & Kampus","category":"Natural Makeup","price":175000,"duration":"± 60 menit","imageUrl":"","description":"Riasan natural yang tetap tampil bagus di kamera, cocok untuk sesi foto, seminar, atau acara kampus."},
+  {"id":"3","name":"Party Makeup","category":"Party Makeup","price":250000,"duration":"± 75 menit","imageUrl":"","description":"Riasan untuk pesta dan acara spesial dengan hasil akhir elegan dan tahan lama."},
+  {"id":"4","name":"Makeup Wisuda","category":"Party Makeup","price":300000,"duration":"± 90 menit","imageUrl":"","description":"Riasan khusus wisuda: rapi, awet seharian, dan nyaman dipakai bersama toga."},
+  {"id":"5","name":"Makeup Ulang Tahun","category":"Party Makeup","price":250000,"duration":"± 75 menit","imageUrl":"","description":"Tampil cantik dan percaya diri di hari ulang tahun atau acara perayaan lainnya."},
+  {"id":"6","name":"Bridal Makeup Akad","category":"Bridal Makeup","price":800000,"duration":"± 2 jam","imageUrl":"","description":"Riasan calon pengantin untuk akad sesuai konsep dan kebutuhan acara. Konsultasi konsep via WhatsApp."},
+  {"id":"7","name":"Bridal Makeup Resepsi","category":"Bridal Makeup","price":1200000,"duration":"± 3 jam","imageUrl":"","description":"Riasan pengantin untuk resepsi dengan tampilan feminin, elegan, dan modern."}
+]
