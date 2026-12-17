@@ -1,5 +1,7 @@
 class ServiceItem {
   final String id, name, category, description, imageUrl, duration;
+  final String detail, suitableFor;
+  final List<String> includes, preparation;
   final int price;
 
   const ServiceItem({
@@ -10,7 +12,14 @@ class ServiceItem {
     required this.imageUrl,
     required this.duration,
     required this.price,
+    this.detail = '',
+    this.suitableFor = '',
+    this.includes = const [],
+    this.preparation = const [],
   });
+
+  static List<String> _strings(dynamic v) =>
+      v is List ? v.map((e) => e.toString()).toList() : <String>[];
 
   factory ServiceItem.fromJson(Map<String, dynamic> j) => ServiceItem(
         id: j['id'].toString(),
@@ -20,6 +29,10 @@ class ServiceItem {
         imageUrl: j['imageUrl'] ?? '',
         duration: j['duration'] ?? '',
         price: (j['price'] as num?)?.toInt() ?? 0,
+        detail: j['detail'] ?? '',
+        suitableFor: j['suitableFor'] ?? '',
+        includes: _strings(j['includes']),
+        preparation: _strings(j['preparation']),
       );
 
   Map<String, dynamic> toJson() => {
@@ -30,5 +43,9 @@ class ServiceItem {
         'imageUrl': imageUrl,
         'duration': duration,
         'price': price,
+        'detail': detail,
+        'suitableFor': suitableFor,
+        'includes': includes,
+        'preparation': preparation,
       };
 }

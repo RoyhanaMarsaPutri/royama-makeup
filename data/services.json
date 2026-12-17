@@ -1,9 +1,184 @@
 [
-  {"id":"1","name":"Natural Makeup Harian","category":"Natural Makeup","price":150000,"duration":"± 45 menit","imageUrl":"","description":"Riasan natural dan sederhana untuk kegiatan sehari-hari, kuliah, atau acara santai. Hasil segar, rapi, dan tidak berlebihan."},
-  {"id":"2","name":"Natural Makeup Foto & Kampus","category":"Natural Makeup","price":175000,"duration":"± 60 menit","imageUrl":"","description":"Riasan natural yang tetap tampil bagus di kamera, cocok untuk sesi foto, seminar, atau acara kampus."},
-  {"id":"3","name":"Party Makeup","category":"Party Makeup","price":250000,"duration":"± 75 menit","imageUrl":"","description":"Riasan untuk pesta dan acara spesial dengan hasil akhir elegan dan tahan lama."},
-  {"id":"4","name":"Makeup Wisuda","category":"Party Makeup","price":300000,"duration":"± 90 menit","imageUrl":"","description":"Riasan khusus wisuda: rapi, awet seharian, dan nyaman dipakai bersama toga."},
-  {"id":"5","name":"Makeup Ulang Tahun","category":"Party Makeup","price":250000,"duration":"± 75 menit","imageUrl":"","description":"Tampil cantik dan percaya diri di hari ulang tahun atau acara perayaan lainnya."},
-  {"id":"6","name":"Bridal Makeup Akad","category":"Bridal Makeup","price":800000,"duration":"± 2 jam","imageUrl":"","description":"Riasan calon pengantin untuk akad sesuai konsep dan kebutuhan acara. Konsultasi konsep via WhatsApp."},
-  {"id":"7","name":"Bridal Makeup Resepsi","category":"Bridal Makeup","price":1200000,"duration":"± 3 jam","imageUrl":"","description":"Riasan pengantin untuk resepsi dengan tampilan feminin, elegan, dan modern."}
+  {
+    "id": "1",
+    "name": "Natural Makeup Harian",
+    "category": "Natural Makeup",
+    "price": 150000,
+    "duration": "± 45 menit",
+    "imageUrl": "assets/images/natural_harian.jpg",
+    "description": "Riasan natural dan sederhana untuk kegiatan sehari-hari, kuliah, atau acara santai. Hasil segar, rapi, dan tidak berlebihan.",
+    "detail": "Pilihan paling ringan dan praktis untuk tampil segar setiap hari. Fokusnya pada kulit yang tampak sehat dan merata, alis yang rapi, serta warna pipi dan bibir yang lembut tanpa kesan tebal. Cocok bila kamu ingin terlihat rapi dan percaya diri tanpa riasan yang terlalu menonjol.",
+    "includes": [
+      "Persiapan kulit (skin prep) ringan",
+      "Base makeup tipis dan merata",
+      "Alis natural",
+      "Eyeshadow dan eyeliner tipis dengan warna netral",
+      "Blush on dan highlight lembut",
+      "Lipstik atau lip tint warna natural",
+      "Setting spray agar riasan lebih awet"
+    ],
+    "suitableFor": "Kuliah, kerja, nongkrong, pertemuan keluarga, dan acara santai.",
+    "preparation": [
+      "Datang dengan wajah bersih dan sudah memakai pelembap.",
+      "Rapikan atau ikat rambut agar tidak mengganggu proses rias.",
+      "Siapkan contoh tampilan jika ada keinginan khusus."
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Natural Makeup Foto & Kampus",
+    "category": "Natural Makeup",
+    "price": 175000,
+    "duration": "± 60 menit",
+    "imageUrl": "assets/images/natural_foto.jpg",
+    "description": "Riasan natural yang tetap tampil bagus di kamera, cocok untuk sesi foto, seminar, atau acara kampus.",
+    "detail": "Tampilan natural yang dibuat sedikit lebih tegas pada alis, mata, dan bibir supaya tidak terlihat pucat di kamera. Hasilnya tetap halus dan tidak berlebihan, sehingga nyaman dipakai seharian di kampus maupun saat sesi foto.",
+    "includes": [
+      "Persiapan kulit (skin prep)",
+      "Base makeup halus yang ramah kamera",
+      "Kontur dan highlight tipis",
+      "Alis natural yang lebih tegas",
+      "Eyeshadow, eyeliner, dan maskara",
+      "Blush on",
+      "Lipstik tahan lama",
+      "Setting spray dan bedak finishing"
+    ],
+    "suitableFor": "Sesi foto, seminar, sidang, presentasi, foto profil, dan acara kampus.",
+    "preparation": [
+      "Kirim atau bawa contoh foto tampilan yang diinginkan.",
+      "Beri tahu warna pakaian agar warna riasan serasi.",
+      "Informasikan jika kulitmu sensitif terhadap produk tertentu."
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Party Makeup",
+    "category": "Party Makeup",
+    "price": 250000,
+    "duration": "± 75 menit",
+    "imageUrl": "assets/images/party.jpg",
+    "description": "Riasan untuk pesta dan acara spesial dengan hasil akhir elegan dan tahan lama.",
+    "detail": "Riasan dengan warna dan detail yang lebih berani untuk acara malam atau pesta. Mata dibuat lebih menonjol, wajah lebih terdefinisi, dan hasil akhirnya dibuat tahan lama agar tetap cantik dari awal hingga akhir acara.",
+    "includes": [
+      "Persiapan kulit (skin prep)",
+      "Base makeup dengan coverage menengah",
+      "Kontur dan highlight",
+      "Eyeshadow dan eyeliner yang lebih tegas",
+      "Maskara dan alis",
+      "Blush on",
+      "Lipstik sesuai tema acara",
+      "Setting spray untuk daya tahan"
+    ],
+    "suitableFor": "Pesta, dinner, kondangan, acara keluarga besar, dan sesi foto malam hari.",
+    "preparation": [
+      "Beri tahu tema atau warna busana acara.",
+      "Datang lebih awal agar tidak terburu-buru.",
+      "Permintaan tambahan dapat dibicarakan lewat WhatsApp sebelum hari acara."
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Makeup Wisuda",
+    "category": "Party Makeup",
+    "price": 300000,
+    "duration": "± 90 menit",
+    "imageUrl": "assets/images/wisuda.jpg",
+    "description": "Riasan khusus wisuda: rapi, awet seharian, dan nyaman dipakai bersama toga.",
+    "detail": "Dirancang untuk hari wisuda yang panjang: dari prosesi, foto bersama keluarga, hingga foto studio. Riasan dibuat rapi, elegan, dan tahan lama, serta tetap terlihat segar meski cuaca panas atau banyak beraktivitas.",
+    "includes": [
+      "Persiapan kulit (skin prep)",
+      "Base makeup tahan lama",
+      "Kontur dan highlight halus",
+      "Alis rapi",
+      "Riasan mata elegan",
+      "Blush on",
+      "Lipstik tahan lama",
+      "Setting spray agar awet seharian"
+    ],
+    "suitableFor": "Wisuda, foto studio wisuda, dan acara formal sepanjang hari.",
+    "preparation": [
+      "Pesan jadwal lebih awal karena musim wisuda biasanya ramai.",
+      "Beri tahu warna kebaya atau pakaian di balik toga.",
+      "Datang tepat waktu agar masih ada waktu sebelum prosesi dimulai."
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Makeup Ulang Tahun",
+    "category": "Party Makeup",
+    "price": 250000,
+    "duration": "± 75 menit",
+    "imageUrl": "assets/images/ulang_tahun.jpg",
+    "description": "Tampil cantik dan percaya diri di hari ulang tahun atau acara perayaan lainnya.",
+    "detail": "Riasan ceria dan segar untuk merayakan hari spesialmu. Warna dipilih mengikuti tema pesta dan gaya busana, sehingga kamu tetap terlihat menonjol di foto maupun saat bertemu tamu.",
+    "includes": [
+      "Persiapan kulit (skin prep)",
+      "Base makeup merata",
+      "Highlight dan blush on yang segar",
+      "Eyeshadow sesuai tema",
+      "Eyeliner dan maskara",
+      "Alis rapi",
+      "Lipstik warna ceria atau natural",
+      "Setting spray"
+    ],
+    "suitableFor": "Ulang tahun, syukuran, reuni, dan acara perayaan lainnya.",
+    "preparation": [
+      "Ceritakan tema pesta dan warna busana yang akan dipakai.",
+      "Sampaikan jika ingin tampilan lebih natural atau lebih glam.",
+      "Pastikan alamat dan jam mulai sudah benar saat checkout."
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Bridal Makeup Akad",
+    "category": "Bridal Makeup",
+    "price": 800000,
+    "duration": "± 2 jam",
+    "imageUrl": "assets/images/bridal_akad.jpg",
+    "description": "Riasan calon pengantin untuk akad sesuai konsep dan kebutuhan acara. Konsultasi konsep via WhatsApp.",
+    "detail": "Riasan untuk momen akad yang sakral: lembut, anggun, dan sesuai konsep yang kamu inginkan. Sebelum hari H, konsep dan referensi riasan dikonsultasikan lebih dulu lewat WhatsApp supaya hasilnya sesuai harapan dan busana pengantin.",
+    "includes": [
+      "Konsultasi konsep melalui WhatsApp",
+      "Persiapan kulit (skin prep) lebih detail",
+      "Base makeup halus dan tahan lama",
+      "Kontur dan highlight",
+      "Alis rapi",
+      "Riasan mata sesuai konsep",
+      "Blush on dan lipstik",
+      "Setting spray untuk daya tahan"
+    ],
+    "suitableFor": "Akad nikah, lamaran, dan acara sakral pra-pernikahan.",
+    "preparation": [
+      "Konsultasikan konsep jauh hari lewat WhatsApp.",
+      "Kirim foto busana dan referensi riasan yang kamu suka.",
+      "Rawat kulit beberapa hari sebelumnya dan hindari mencoba produk baru mendadak.",
+      "Istirahat cukup pada malam sebelum acara."
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Bridal Makeup Resepsi",
+    "category": "Bridal Makeup",
+    "price": 1200000,
+    "duration": "± 3 jam",
+    "imageUrl": "assets/images/bridal_resepsi.jpg",
+    "description": "Riasan pengantin untuk resepsi dengan tampilan feminin, elegan, dan modern.",
+    "detail": "Riasan pengantin untuk hari resepsi dengan tampilan feminin, elegan, dan modern. Dibuat lebih detail dan tahan lama karena acara berlangsung panjang, dengan banyak sesi foto dan pertemuan dengan tamu.",
+    "includes": [
+      "Konsultasi konsep melalui WhatsApp",
+      "Persiapan kulit (skin prep) lebih detail",
+      "Base makeup tahan lama untuk acara seharian",
+      "Kontur dan highlight",
+      "Riasan mata yang lebih detail",
+      "Alis, blush on, dan lipstik",
+      "Setting spray untuk daya tahan"
+    ],
+    "suitableFor": "Resepsi pernikahan, sesi foto pernikahan, dan acara adat.",
+    "preparation": [
+      "Konsultasikan konsep dan busana jauh hari lewat WhatsApp.",
+      "Pastikan lokasi, jam mulai, dan jam kedatangan sudah dikonfirmasi.",
+      "Rawat kulit beberapa hari sebelumnya dan istirahat cukup.",
+      "Siapkan ruangan dengan pencahayaan yang baik untuk proses rias."
+    ]
+  }
 ]

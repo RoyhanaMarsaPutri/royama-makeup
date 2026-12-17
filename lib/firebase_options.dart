@@ -54,7 +54,7 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyC8S0RtXUGKNM9aVo9fji0LZPHnRc-cxag',
-    appId: '1:104862673887:android:fca47ed1d981019350326a',
+    appId: '1:104862673887:android:e6030475a312251850326a',
     messagingSenderId: '104862673887',
     projectId: 'royama-beauty',
     storageBucket: 'royama-beauty.firebasestorage.app',

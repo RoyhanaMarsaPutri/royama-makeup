@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../models/service_item.dart';
 import '../services/api_service.dart';
+import '../widgets/brand_logo.dart';
 import '../widgets/service_card.dart';
 import '../widgets/state_views.dart';
 import 'detail_screen.dart';
@@ -21,13 +22,46 @@ class _CatalogScreenState extends State<CatalogScreen> {
 
   @override
   Widget build(BuildContext context) => Column(children: [
+        Container(
+          width: double.infinity,
+          margin: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+          padding: const EdgeInsets.all(18),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(20),
+            gradient: const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFFD81B60), Color(0xFFF06292)],
+            ),
+            boxShadow: const [
+              BoxShadow(color: Color(0x33D81B60), blurRadius: 14, offset: Offset(0, 6)),
+            ],
+          ),
+          child: const Row(children: [
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text('Makeup for Your Special Moments',
+                    style: TextStyle(
+                        color: Colors.white, fontSize: 18, fontWeight: FontWeight.bold)),
+                SizedBox(height: 4),
+                Text('Pilih layanan, isi jadwal, kami konfirmasi lewat WhatsApp.',
+                    style: TextStyle(color: Colors.white70)),
+              ]),
+            ),
+            SizedBox(width: 12),
+            BrandLogo(size: 64, ring: true),
+          ]),
+        ),
         Padding(
-          padding: const EdgeInsets.fromLTRB(12, 12, 12, 4),
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
           child: TextField(
             decoration: const InputDecoration(
               hintText: 'Cari layanan makeup...',
               prefixIcon: Icon(Icons.search),
-              border: OutlineInputBorder(),
+              border: OutlineInputBorder(
+                  borderRadius: BorderRadius.all(Radius.circular(14))),
+              filled: true,
+              fillColor: Colors.white,
               isDense: true,
             ),
             onChanged: (v) => setState(() => _query = v),
