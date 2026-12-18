@@ -17,10 +17,7 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      return web;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
@@ -58,5 +55,14 @@ class DefaultFirebaseOptions {
     messagingSenderId: '104862673887',
     projectId: 'royama-beauty',
     storageBucket: 'royama-beauty.firebasestorage.app',
+  );
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyB1O0Xc4f-svL5SNf-wdcMa-SDqw8BKB78',
+    appId: '1:104862673887:web:b43a4bbf60c9f93c50326a',
+    messagingSenderId: '104862673887',
+    projectId: 'royama-beauty',
+    authDomain: 'royama-beauty.firebaseapp.com',
+    storageBucket: 'royama-beauty.firebasestorage.app',
+    measurementId: 'G-W16QRH701Z',
   );
 }

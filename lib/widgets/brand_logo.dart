@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Logo Royama Beauty (assets/icon/logo.png).
+/// Logo Royama Beauty (assets/icon/logo_full.png).
 /// [ring] menambahkan bingkai putih + bayangan lembut di sekeliling logo.
 class BrandLogo extends StatelessWidget {
   final double size;
@@ -12,7 +12,7 @@ class BrandLogo extends StatelessWidget {
     final cs = Theme.of(context).colorScheme;
     final logo = ClipOval(
       child: Image.asset(
-        'assets/icon/logo.png',
+        'assets/icon/logo_full.png',
         width: size,
         height: size,
         fit: BoxFit.cover,
