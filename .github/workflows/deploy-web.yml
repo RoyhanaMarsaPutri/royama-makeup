@@ -18,10 +18,9 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
-      - run: flutter create . --platforms=web
+      - run: flutter create . --platforms=web --project-name royama_beauty
       - run: flutter pub get
-      - run: dart run sqflite_common_ffi_web:setup
-      - run: flutter build web --release --base-href /royama-makeup/
+      - run: flutter build web --release --base-href "/royama-makeup/"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web
