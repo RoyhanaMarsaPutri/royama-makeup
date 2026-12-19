@@ -1,11 +1,11 @@
 {
-    "name": "royama_beauty",
-    "short_name": "royama_beauty",
+    "name": "Royama Beauty",
+    "short_name": "Royama Beauty",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Aplikasi booking makeup ROYAMA BEAUTY Jambi",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
