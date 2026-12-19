@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../models/transaction_record.dart';
 import '../providers/cart_provider.dart';
 import '../services/db_service.dart';
+import '../services/whatsapp_service.dart';
 import '../utils.dart';
 
 class CheckoutScreen extends StatefulWidget {
@@ -85,7 +86,17 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
         title: const Text('Pesanan Berhasil'),
         content: Text('Kode: ${trx.id}\nStatus: ${trx.status}\n\n'
             'Harga & jadwal akan dikonfirmasi oleh ROYAMA BEAUTY via WhatsApp.'),
-        actions: [TextButton(onPressed: () => Navigator.pop(d), child: const Text('OK'))],
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(d), child: const Text('Nanti')),
+          FilledButton.icon(
+            icon: const Icon(Icons.chat),
+            label: const Text('Konfirmasi via WhatsApp'),
+            onPressed: () {
+              openWhatsApp(buildOrderMessage(trx));
+              Navigator.pop(d);
+            },
+          ),
+        ],
       ),
     );
     if (!mounted) return;

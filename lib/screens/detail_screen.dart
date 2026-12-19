@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/service_item.dart';
 import '../providers/cart_provider.dart';
+import '../services/whatsapp_service.dart';
 import '../utils.dart';
 import '../widgets/service_card.dart';
 
@@ -121,6 +122,16 @@ class DetailScreen extends StatelessWidget {
                   ]),
                 ),
               const SizedBox(height: 8),
+              SizedBox(
+                width: double.infinity,
+                child: OutlinedButton.icon(
+                  icon: const Icon(Icons.chat_outlined),
+                  label: const Text('Tanya layanan ini via WhatsApp'),
+                  onPressed: () => openWhatsApp(
+                      'Halo ROYAMA BEAUTY, saya ingin bertanya tentang layanan ${item.name} (${rupiah(item.price)}).'),
+                ),
+              ),
+              const SizedBox(height: 12),
               Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
